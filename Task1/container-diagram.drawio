@@ -1,0 +1,130 @@
+<mxfile host="app.diagrams.net" modified="2026-08-16T00:00:00.000Z" agent="draw.io" version="24.0.0" type="device">
+  <diagram name="C4 Container - Будущее 2.0 (целевое состояние)" id="c4-container-future20">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1650" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="title" value="Целевая архитектура компании &quot;Будущее 2.0&quot; (диаграмма контейнеров C4, горизонт 1 год)" style="text;html=1;fontSize=16;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="0" width="900" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Scenario annotations -->
+        <mxCell id="ann1" value="Сценарий: независимое развитие финтех и ИИ направлений. Каждый домен получает собственное хранилище и подключается к платформе через интеграционный слой, без правок в DWH." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;dashed=1;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="340" y="40" width="560" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ann2" value="Сценарий: быстрая подготовка отчетности. Облачная платформа данных и портал самообслуживания сокращают построение отчетов с часов до минут." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;dashed=1;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="980" y="40" width="340" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ann3" value="Сценарий: масштабирование под новые бизнес направления. Новые партнеры (фармацевтика, электроника) подключаются через интеграционный слой по единому API." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;dashed=1;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1360" y="40" width="220" height="100" as="geometry" />
+        </mxCell>
+
+        <!-- Domain: Клиники -->
+        <mxCell id="domClinic" value="Домен: Клиники" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;verticalAlign=top;fontSize=13;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="40" y="260" width="260" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="clinicApp" value="Клиентское приложение клиники&lt;br&gt;&lt;i&gt;[PowerBuilder, легаси]&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="300" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="clinicStore" value="Домен-хранилище клиники&lt;br&gt;&lt;i&gt;[Cloud, целевое]&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="400" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Domain: ИИ-сервисы -->
+        <mxCell id="domAi" value="Домен: ИИ-сервисы" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;verticalAlign=top;fontSize=13;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="340" y="260" width="260" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="aiServices" value="ИИ-сервисы для медицинских данных&lt;br&gt;&lt;i&gt;[Python]&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="360" y="300" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="aiStore" value="Домен-хранилище ИИ&lt;br&gt;&lt;i&gt;[Cloud, целевое]&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="360" y="400" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Domain: Финтех -->
+        <mxCell id="domFintech" value="Домен: Финтех" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;verticalAlign=top;fontSize=13;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="640" y="260" width="260" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="fintechServices" value="Финтех-сервисы&lt;br&gt;&lt;i&gt;[Golang, Java]&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="660" y="300" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="fintechStore" value="Домен-хранилище финтеха&lt;br&gt;&lt;i&gt;[Cloud, целевое]&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="660" y="400" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Domain: Головной офис / Платформа данных -->
+        <mxCell id="domHq" value="Домен: Головной офис, платформа данных" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;verticalAlign=top;fontSize=13;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="980" y="200" width="340" height="290" as="geometry" />
+        </mxCell>
+        <mxCell id="legacyDwh" value="Legacy DWH&lt;br&gt;&lt;i&gt;[MS SQL Server 2008]&lt;/i&gt;&lt;br&gt;медкарты, истории болезни, результаты исследований" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#9673a6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="240" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="dataPlatform" value="Облачная платформа данных (Lakehouse)&lt;br&gt;&lt;i&gt;[Cloud Data Platform]&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="320" width="300" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="selfPortal" value="Портал самообслуживания (витрина данных)&lt;br&gt;&lt;i&gt;[Self-Service Portal]&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="400" width="300" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Domain: Внешние партнеры -->
+        <mxCell id="domPartners" value="Будущие партнеры" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;verticalAlign=top;fontSize=13;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1360" y="260" width="220" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="partnerPharma" value="Партнер: фармацевтика&lt;br&gt;&lt;i&gt;[будущая интеграция]&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1380" y="300" width="180" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="partnerElectronics" value="Партнер: производитель электроники&lt;br&gt;&lt;i&gt;[будущая интеграция]&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1380" y="400" width="180" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Integration layer -->
+        <mxCell id="integration" value="Интеграционный слой (Event Bus / API Gateway)&lt;br&gt;&lt;i&gt;замена устаревшей ESB на Apache Camel&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="560" width="1540" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="legend" value="Условные обозначения:&lt;br&gt;сплошная линия - целевой поток данных&lt;br&gt;пунктирная линия - существующая легаси связь или будущая интеграция&lt;br&gt;Legacy DWH намеренно не связан с платформой данных: медкарты и истории болезни не выгружаются в витрину и не используются для аналитики." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="660" width="560" height="100" as="geometry" />
+        </mxCell>
+
+        <!-- Edges -->
+        <mxCell id="e1" value="операционные данные клиники, без мед.карт" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="clinicStore" target="integration">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="агрегированные результаты ИИ-анализа" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="aiStore" target="integration">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" value="финансовые операции, обезличенные метрики" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="fintechStore" target="integration">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" value="унифицированный поток данных из доменов" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" edge="1" parent="1" source="integration" target="dataPlatform">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="данные для отчетов по уровню доступа" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="dataPlatform" target="selfPortal">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="медкарты, истории болезни, результаты исследований" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;startArrow=block;dashed=1;strokeColor=#b85450;" edge="1" parent="1" source="legacyDwh" target="clinicApp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" value="запросы к финтех- и ИИ-сервисам" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;startArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.3;" edge="1" parent="1" source="clinicApp" target="integration">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="интеграция с клиникой и головным офисом" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;startArrow=block;" edge="1" parent="1" source="fintechServices" target="integration">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="передача результатов диагностики" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;startArrow=block;" edge="1" parent="1" source="aiServices" target="integration">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="будущее API-подключение" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;dashed=1;" edge="1" parent="1" source="partnerPharma" target="integration">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="будущее API-подключение" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;dashed=1;" edge="1" parent="1" source="partnerElectronics" target="integration">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

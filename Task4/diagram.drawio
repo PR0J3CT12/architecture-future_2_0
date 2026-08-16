@@ -1,0 +1,99 @@
+<mxfile host="app.diagrams.net" modified="2026-08-16T00:00:00.000Z" agent="draw.io" version="24.0.0" type="device">
+  <diagram name="Автоматизация развертывания" id="deploy-automation-future20">
+    <mxGraphModel dx="1400" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="750" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="title" value="Диаграмма автоматизации развертывания: пилотное окружение домена ИИ-сервисов (Yandex Cloud)" style="text;html=1;fontSize=15;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="0" width="900" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Manual zone -->
+        <mxCell id="manualZone" value="Выполняется вручную" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;verticalAlign=top;fontSize=13;fontStyle=1;align=center;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="50" width="280" height="620" as="geometry" />
+        </mxCell>
+        <mxCell id="m1" value="Регистрация облака и каталога (cloud, folder) в Yandex Cloud" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="100" width="240" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="m2" value="Настройка биллинга и лимитов расходов" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="190" width="240" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="m3" value="Создание сервисного аккаунта и выпуск OAuth / IAM токена для Terraform" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="280" width="240" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="m4" value="Генерация SSH-ключа для доступа к виртуальной машине" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="370" width="240" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="m5" value="Настройка ПО и зависимостей ИИ-сервисов внутри виртуальной машины после ее создания" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="460" width="240" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="m6" value="Согласование и ручная проверка правил доступа перед первым apply" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#b85450;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="550" width="240" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Terraform zone -->
+        <mxCell id="tfZone" value="Управляется Terraform" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;verticalAlign=top;fontSize=13;fontStyle=1;align=center;" vertex="1" parent="1">
+          <mxGeometry x="340" y="50" width="740" height="620" as="geometry" />
+        </mxCell>
+
+        <mxCell id="tNetwork" value="yandex_vpc_network&lt;br&gt;ai-domain-network" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="380" y="110" width="240" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tSubnet" value="yandex_vpc_subnet&lt;br&gt;ai-domain-network-subnet&lt;br&gt;10.10.0.0/24" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="380" y="220" width="240" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="tSg" value="yandex_vpc_security_group&lt;br&gt;ai-domain-network-sg&lt;br&gt;SSH 22, HTTPS 443" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="700" y="220" width="260" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="tDisk" value="yandex_compute_disk&lt;br&gt;ai-domain-pilot-vm-boot-disk&lt;br&gt;network-hdd, 20 ГБ" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="380" y="340" width="240" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="tVm" value="yandex_compute_instance&lt;br&gt;ai-domain-pilot-vm&lt;br&gt;standard-v3, 2 vCPU, 4 ГБ RAM" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="380" y="460" width="240" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="tNat" value="NAT (публичный IP)&lt;br&gt;настраивается на сетевом интерфейсе VM, nat = true" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="700" y="460" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="tOut" value="outputs.tf&lt;br&gt;vm_external_ip, vm_internal_ip, network_id, subnet_id" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="380" y="580" width="580" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Edges within terraform zone -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="tNetwork" target="tSubnet">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="tNetwork" target="tSg">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="tSubnet" target="tVm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="tSg" target="tVm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="tDisk" target="tVm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;" edge="1" parent="1" source="tVm" target="tNat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;" edge="1" parent="1" source="tVm" target="tOut">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Cross-zone edges -->
+        <mxCell id="e8" value="токен и ключ передаются в Terraform как входные переменные" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;fontSize=10;" edge="1" parent="1" source="m3" target="tNetwork">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="ключ прописывается в metadata виртуальной машины" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;fontSize=10;" edge="1" parent="1" source="m4" target="tVm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="выполняется после успешного terraform apply" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;dashed=1;fontSize=10;" edge="1" parent="1" source="tVm" target="m5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
