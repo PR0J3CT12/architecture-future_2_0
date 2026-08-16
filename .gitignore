@@ -1,0 +1,5 @@
+.idea
+Task4/key.json
+Task4/*.tfstate
+Task4/*.tfstate.backup
+Task4/.terraform/

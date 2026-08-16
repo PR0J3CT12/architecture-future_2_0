@@ -1,0 +1,131 @@
+<mxfile host="app.diagrams.net" modified="2026-08-16T00:00:00.000Z" agent="draw.io" version="24.0.0" type="device">
+  <diagram name="DFD - Домены и потоки данных" id="dfd-domains-future20">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1650" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="title" value="Диаграмма потоков данных (DFD): домены и ключевые бизнес-сценарии" style="text;html=1;fontSize=16;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="0" width="900" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- External entities -->
+        <mxCell id="entPatient" value="Пациент клиники" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="260" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="entBankClient" value="Клиент банка" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="40" width="260" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="entNewFintech" value="Новый финтех-сервис (сценарий интеграции)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="940" y="40" width="300" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="entPartner" value="Партнер: фармацевтика / электроника" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1280" y="40" width="260" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Processes: domain layer -->
+        <mxCell id="p1" value="1.0&lt;br&gt;Обработка клинических данных" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="160" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" value="3.0&lt;br&gt;ИИ-анализ медицинских данных" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="340" y="160" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" value="2.0&lt;br&gt;Финтех-обработка" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="640" y="160" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p6" value="6.0&lt;br&gt;Партнерская интеграция (будущее)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1280" y="160" width="260" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Data stores: domain layer -->
+        <mxCell id="d1" value="D1: Legacy DWH&lt;br&gt;медкарты, истории болезни, результаты исследований" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#9673a6;fontSize=11;boundedLbl=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="280" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="d4" value="D4: Хранилище ИИ&lt;br&gt;результаты анализа" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=11;boundedLbl=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="280" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" value="D3: Хранилище финтеха" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d79b00;fontSize=11;boundedLbl=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="280" width="260" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Integration layer -->
+        <mxCell id="p4" value="4.0  Интеграционный слой (Event Bus / API Gateway)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=13;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="420" width="1500" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Platform layer -->
+        <mxCell id="d5" value="D5: Платформа данных (Lakehouse)&lt;br&gt;только немедицинские агрегаты доменов" style="shape=cylinder;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=11;boundedLbl=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="550" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" value="5.0&lt;br&gt;Формирование витрины самообслуживания" style="ellipse;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="640" y="660" width="260" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="entBizUser" value="Бизнес-пользователь (аналитик, менеджер клиники, финтеха)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=12;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="780" width="260" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="legend" value="Условные обозначения: прямоугольник - внешняя сущность, овал - процесс, цилиндр - хранилище данных.&lt;br&gt;D1 (Legacy DWH) намеренно не связан с интеграционным слоем и платформой данных: медицинские карты, истории болезни и результаты исследований не выгружаются в витрину." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="660" width="540" height="90" as="geometry" />
+        </mxCell>
+
+        <!-- Flows -->
+        <mxCell id="f1" value="обращение за медицинской помощью, данные приема" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="entPatient" target="p1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f2" value="медкарта, история болезни, результаты исследований" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="p1" target="d1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f3" value="обезличенные клинические данные для анализа" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="p1" target="p4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f4" value="обезличенные клинические данные" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="p4" target="p3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f5" value="результаты диагностики ИИ" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="p3" target="d4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f6" value="результат анализа (рекомендация)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="p3" target="p4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f7" value="результат анализа возвращается врачу" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;exitX=0.3;exitY=0;entryX=0.7;entryY=1;" edge="1" parent="1" source="p4" target="p1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f8" value="банковская операция" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="entBankClient" target="p2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f9" value="запись транзакции" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="p2" target="d3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f10" value="событие транзакции для аналитики" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="p2" target="p4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f11" value="подключение нового сервиса через единый API-контракт" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="entNewFintech" target="p4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f12" value="данные нового сервиса сохраняются в домене финтеха" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="p4" target="d3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f13" value="запрос на интеграцию (поставки, оборудование)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="entPartner" target="p6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f14" value="подключение партнера через единый API" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;dashed=1;" edge="1" parent="1" source="p6" target="p4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f15" value="агрегированные немедицинские данные доменов" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="p4" target="d5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f16" value="данные для построения отчетов" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="d5" target="p5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f17" value="отчет по срезу данных в пределах уровня доступа" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;" edge="1" parent="1" source="p5" target="entBizUser">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="f18" value="запрос на построение отчета" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;fontSize=10;endArrow=block;exitX=0.3;exitY=0;entryX=0.7;entryY=1;" edge="1" parent="1" source="entBizUser" target="p5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

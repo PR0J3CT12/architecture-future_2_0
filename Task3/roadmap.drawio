@@ -1,0 +1,100 @@
+<mxfile host="app.diagrams.net" modified="2026-08-16T00:00:00.000Z" agent="draw.io" version="24.0.0" type="device">
+  <diagram name="Роадмап изменений" id="roadmap-future20">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="title" value="Роадмап изменений технологического ландшафта &quot;Будущее 2.0&quot; на год" style="text;html=1;fontSize=16;fontStyle=1;align=left;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="900" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Header row -->
+        <mxCell id="hdr0" value="Направление" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="0" y="40" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr1" value="1-3 месяца" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="220" y="40" width="300" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr2" value="4-6 месяцев" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="520" y="40" width="300" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr3" value="7-9 месяцев" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="820" y="40" width="300" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="hdr4" value="10-12 месяцев" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#666666;fontStyle=1;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="40" width="300" height="50" as="geometry" />
+        </mxCell>
+
+        <!-- Row 1: Инфраструктура -->
+        <mxCell id="row1lbl" value="Инфраструктура и платформа" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1;fontSize=12;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="0" y="90" width="220" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row1c1" value="Выбор облачного провайдера, пилотный Terraform-модуль на тестовом окружении.&lt;br&gt;Ответственный: команда инфраструктуры" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="220" y="90" width="300" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row1c2" value="Продуктивный облачный контур, резервное копирование и георезервирование для критичных систем (закрывает проблему 9 из Task1).&lt;br&gt;Ответственный: команда инфраструктуры, DevOps" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="520" y="90" width="300" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row1c3" value="Замена ESB на event-driven интеграционный слой (закрывает проблему 4 из Task1).&lt;br&gt;Ответственный: команда интеграции" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="820" y="90" width="300" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row1c4" value="Оптимизация Power BI: перевод отчетов на платформу данных вместо прямого обращения к DWH (закрывает проблему 6 из Task1).&lt;br&gt;Ответственный: BI-команда" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#9673a6;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="90" width="300" height="150" as="geometry" />
+        </mxCell>
+
+        <!-- Row 2: Данные и домены -->
+        <mxCell id="row2lbl" value="Данные и домены" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="0" y="240" width="220" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row2c1" value="Проектирование границ доменов, разработка API-контрактов интеграционного слоя.&lt;br&gt;Ответственный: архитектурная команда" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="220" y="240" width="300" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row2c2" value="Запуск доменных хранилищ клиники, ИИ, финтеха. Вывод части бизнес-логики из DWH (закрывает проблему 1 из Task1).&lt;br&gt;Ответственный: команды доменов" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="520" y="240" width="300" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row2c3" value="Разделение доступа к медицинским данным на уровне архитектуры, изоляция Legacy DWH от витрины (закрывает проблему 5 из Task1).&lt;br&gt;Ответственный: команда клиник, информационная безопасность" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="820" y="240" width="300" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row2c4" value="Полный перевод аналитической отчетности на платформу данных. DWH остается источником только для исторических медицинских данных.&lt;br&gt;Ответственный: команда Data Platform" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#6c8ebf;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="240" width="300" height="150" as="geometry" />
+        </mxCell>
+
+        <!-- Row 3: Портал самообслуживания -->
+        <mxCell id="row3lbl" value="Портал самообслуживания" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1;fontSize=12;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="0" y="390" width="220" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row3c1" value="Не начато: зависит от результатов проектирования доменов" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#82b366;fontSize=11;align=left;verticalAlign=top;spacing=6;fontStyle=2;" vertex="1" parent="1">
+          <mxGeometry x="220" y="390" width="300" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row3c2" value="Прототип платформы данных (Lakehouse), первые агрегированные витрины по клинике и финтеху (закрывает проблему 2 из Task1).&lt;br&gt;Ответственный: команда Data Platform" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="520" y="390" width="300" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row3c3" value="Запуск портала самообслуживания для пилотных доменов, ролевая модель доступа (закрывает проблему 7 из Task1).&lt;br&gt;Ответственный: команда Data Platform, продуктовая команда" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="820" y="390" width="300" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row3c4" value="Портал доступен всем доменам, добавлен конструктор собственных отчетов для пользователей.&lt;br&gt;Ответственный: продуктовая команда" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#82b366;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="390" width="300" height="150" as="geometry" />
+        </mxCell>
+
+        <!-- Row 4: Партнерства -->
+        <mxCell id="row4lbl" value="Партнерства и масштабирование" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1;fontSize=12;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="0" y="540" width="220" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row4c1" value="Не начато: приоритет ниже, чем устранение критичных проблем 1, 2, 5, 9" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#d6b656;fontSize=11;align=left;verticalAlign=top;spacing=6;fontStyle=2;" vertex="1" parent="1">
+          <mxGeometry x="220" y="540" width="300" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row4c2" value="Не начато: ожидает готовности интеграционного слоя" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#d6b656;fontSize=11;align=left;verticalAlign=top;spacing=6;fontStyle=2;" vertex="1" parent="1">
+          <mxGeometry x="520" y="540" width="300" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row4c3" value="Разработка единого API-контракта для партнерской интеграции.&lt;br&gt;Ответственный: команда интеграции" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="820" y="540" width="300" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="row4c4" value="Пилотное подключение первого фармацевтического партнера через API-контракт (закрывает проблему 4 из Task1 применительно к партнерам).&lt;br&gt;Ответственный: команда интеграции, партнерская команда" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#d6b656;fontSize=11;align=left;verticalAlign=top;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1120" y="540" width="300" height="150" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
